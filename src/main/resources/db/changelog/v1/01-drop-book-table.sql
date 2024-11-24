@@ -1,0 +1,6 @@
+ALTER TABLE IF EXISTS shop.book
+    OWNER to myuser;
+
+DROP TABLE IF EXISTS shop.book;
+
+ALTER SEQUENCE IF EXISTS shop.books_id_seq RESTART WITH 1;
