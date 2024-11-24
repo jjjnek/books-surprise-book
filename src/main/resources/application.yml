@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: books-surprise
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.xml
+    liquibase-schema: shop
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/books-surprise
+    password: secret
+    username: myuser
+  data:
+    jdbc:
+      dialect: postgresql
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+server:
+  port: 8089
+logging:
+  level:
+    org:
+      springframework:
+        web: DEBUG
